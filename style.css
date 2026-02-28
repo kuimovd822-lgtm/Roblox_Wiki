@@ -1,0 +1,123 @@
+.logo {height: 100px;}
+
+body {
+    margin: 0;
+    font-family: "Oswald", sans-serif;
+}
+
+.header {
+    background-color: black;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 200px;
+    padding-right: 200px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+.link {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.link:hover {
+    color: blue;
+}
+
+.textlogo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: white;
+    font-size: 50px;
+}
+
+.about {
+    display: flex;
+}
+
+.right {
+    width: 50%;
+    height: 500px;
+    object-fit: cover;
+    padding-right: 20px;
+    padding-bottom: 50px;
+}
+
+.header {
+    margin-bottom: 70px;
+}
+
+.left {
+    padding-left: 60px;
+    padding-right: 40px;
+}
+
+.news {
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-bottom: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background-color: lightgray;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    padding-bottom: 80px;
+    position: relative;
+}
+
+.cardimg {
+    width: 100%;
+}
+
+.gif {
+    width: 200px;
+    height: 200px;
+}
+
+.btn {
+    background-color: black;
+    padding: 20px;
+    display: inline-block;
+    color: white;
+    border-radius: 100px;
+    align-self: end;
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+}
+
+.footer {
+    margin-top: 50px;
+    background-color: black;
+    padding: 50px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.social:hover {
+    background-color: lightgray;
+}
